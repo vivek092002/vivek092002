@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="GitHub Stats and Top Languages">
+  <defs>
+    <linearGradient id="statsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060a18"/>
+      <stop offset="55%" stop-color="#0d1430"/>
+      <stop offset="100%" stop-color="#170f32"/>
+    </linearGradient>
+    <linearGradient id="statsBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="228" rx="18" fill="url(#statsBg)" stroke="url(#statsBorder)" stroke-width="1.5"/>
+
+  
+    <g transform="translate(24, 24)">
+      <rect width="198" height="84" rx="14" fill="#0b1124" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
+      <rect x="0" y="16" width="3.5" height="52" rx="2" fill="#67e8f9"/>
+      <text x="16" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#94a3b8">CONTRIBUTIONS (1Y)</text>
+      <text x="16" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="29" font-weight="800" fill="#f8fafc">160</text>
+      <text x="16" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#67e8f9" opacity="0.9">50 active days</text>
+    </g>
+    <g transform="translate(236, 24)">
+      <rect width="198" height="84" rx="14" fill="#0b1124" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
+      <rect x="0" y="16" width="3.5" height="52" rx="2" fill="#a78bfa"/>
+      <text x="16" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#94a3b8">PUBLIC REPOS</text>
+      <text x="16" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="29" font-weight="800" fill="#f8fafc">44</text>
+      <text x="16" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#a78bfa" opacity="0.9">36 original repos</text>
+    </g>
+    <g transform="translate(24, 122)">
+      <rect width="198" height="84" rx="14" fill="#0b1124" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
+      <rect x="0" y="16" width="3.5" height="52" rx="2" fill="#34d399"/>
+      <text x="16" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#94a3b8">LONGEST STREAK</text>
+      <text x="16" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="29" font-weight="800" fill="#f8fafc">6d</text>
+      <text x="16" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#34d399" opacity="0.9">Best: 13 on Nov 29</text>
+    </g>
+    <g transform="translate(236, 122)">
+      <rect width="198" height="84" rx="14" fill="#0b1124" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
+      <rect x="0" y="16" width="3.5" height="52" rx="2" fill="#f472b6"/>
+      <text x="16" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#94a3b8">FOLLOWERS / STARS</text>
+      <text x="16" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="29" font-weight="800" fill="#f8fafc">5 / 1</text>
+      <text x="16" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#f472b6" opacity="0.9">7 following</text>
+    </g>
+
+  <!-- Right glass panel: Top Languages -->
+  <rect x="468" y="24" width="408" height="182" rx="14" fill="#0b1124" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
+  <text x="482" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#a78bfa">TOP LANGUAGES · BY REPOS</text>
+  <text x="862" y="45" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#64748b">LIVE API</text>
+  
+    <g transform="translate(482, 66)">
+      <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#e2e8f0">Java</text>
+      <text x="368" y="0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#94a3b8">67% (20)</text>
+      <rect x="0" y="6" width="368" height="7" rx="3.5" fill="#1e293b"/>
+      <rect x="0" y="6" width="0" height="7" rx="3.5" fill="#f89820">
+        <animate attributeName="width" from="0" to="245" dur="0.9s" begin="0.0s" fill="freeze"/>
+      </rect>
+    </g>
+    <g transform="translate(482, 93)">
+      <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#e2e8f0">CSS</text>
+      <text x="368" y="0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#94a3b8">10% (3)</text>
+      <rect x="0" y="6" width="368" height="7" rx="3.5" fill="#1e293b"/>
+      <rect x="0" y="6" width="0" height="7" rx="3.5" fill="#663399">
+        <animate attributeName="width" from="0" to="37" dur="0.9s" begin="0.12s" fill="freeze"/>
+      </rect>
+    </g>
+    <g transform="translate(482, 120)">
+      <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#e2e8f0">HTML</text>
+      <text x="368" y="0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#94a3b8">7% (2)</text>
+      <rect x="0" y="6" width="368" height="7" rx="3.5" fill="#1e293b"/>
+      <rect x="0" y="6" width="0" height="7" rx="3.5" fill="#e34c26">
+        <animate attributeName="width" from="0" to="25" dur="0.9s" begin="0.24s" fill="freeze"/>
+      </rect>
+    </g>
+    <g transform="translate(482, 147)">
+      <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#e2e8f0">JavaScript</text>
+      <text x="368" y="0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#94a3b8">7% (2)</text>
+      <rect x="0" y="6" width="368" height="7" rx="3.5" fill="#1e293b"/>
+      <rect x="0" y="6" width="0" height="7" rx="3.5" fill="#f1e05a">
+        <animate attributeName="width" from="0" to="25" dur="0.9s" begin="0.36s" fill="freeze"/>
+      </rect>
+    </g>
+    <g transform="translate(482, 174)">
+      <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#e2e8f0">TypeScript</text>
+      <text x="368" y="0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#94a3b8">7% (2)</text>
+      <rect x="0" y="6" width="368" height="7" rx="3.5" fill="#1e293b"/>
+      <rect x="0" y="6" width="0" height="7" rx="3.5" fill="#3178c6">
+        <animate attributeName="width" from="0" to="25" dur="0.9s" begin="0.48s" fill="freeze"/>
+      </rect>
+    </g>
+</svg>
